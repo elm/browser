@@ -124,7 +124,7 @@ function _Browser_makeAnimator(model, draw)
 	{
 		model = nextModel;
 
-		isSync
+		isSync || __VirtualDom_doc.activeViewTransition
 			? ( draw(model),
 				state === __4_PENDING_REQUEST && (state = __4_EXTRA_REQUEST)
 				)
